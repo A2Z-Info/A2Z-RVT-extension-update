@@ -16,6 +16,10 @@ We build tools, automation and integrations that help architects and design team
 - **Update feed:** version details and release notes for the A2Z Revit extension
 - **Images:** banners and screenshots for those releases
 
+## Screenshots
+
+[Screenshots of every A2Z Revit Extension tool](screenshots/README.md), with descriptions ([JSON index](screenshots/screenshots.json)).
+
 ## Verified
 
 This is the official GitHub account of A2Z. Our domain, [froma2z.co.uk](https://www.froma2z.co.uk), is verified on this account, and this account is linked from our website.

@@ -1,0 +1,147 @@
+{
+  "product": "A2Z extension for Autodesk Revit",
+  "publisher": "A2Z",
+  "website": "https://www.froma2z.co.uk/",
+  "screenshots": [
+    {
+      "file": "a2z-revit-ribbon-tab.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-ribbon-tab.png",
+      "tool": "A2Z ribbon tab",
+      "title": "A2Z ribbon tab in Autodesk Revit",
+      "description": "The A2Z tab on the Revit ribbon. A2Z panel: Settings, Automate. Sheet Tools: Revision Manager, Doc Suite, Anno Suite. Model Tools: ReNumber, Paramport. Output: Family Library, Package Up, Expert Sheets.",
+      "width": 2121,
+      "height": 276,
+      "page": "https://www.froma2z.co.uk/tools"
+    },
+    {
+      "file": "a2z-revit-expert-sheets-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-expert-sheets-in-revit.png",
+      "tool": "Expert Sheets",
+      "title": "A2Z Expert Sheets: choosing sheets to batch export",
+      "description": "The Selection step, listing sheet numbers, names, revisions, revision dates and custom file names, with export types PDF & DWG, IFC, NWC and Image.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/expert-sheets"
+    },
+    {
+      "file": "a2z-revit-revision-manager-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-revision-manager-in-revit.png",
+      "tool": "Revision Manager",
+      "title": "A2Z Revision Manager: revisions across every sheet",
+      "description": "A grid of sheets against revision sequences, a list of revision sequences with dates, and an Export Revision History button.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/revision-manager"
+    },
+    {
+      "file": "a2z-revit-doc-suite-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-doc-suite-in-revit.png",
+      "tool": "Doc Suite",
+      "title": "A2Z Documentation Suite: task list",
+      "description": "The Doc Suite task window with Create Views and Create Sheets. Align Views is shown as still in development.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/doc-suite"
+    },
+    {
+      "file": "a2z-revit-create-views-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-create-views-in-revit.png",
+      "tool": "Doc Suite",
+      "title": "A2Z Doc Suite: Create Views",
+      "description": "Choosing view types (floor plan, reflected ceiling plan, elevation, section, 3D view) and the rooms or levels to create them for.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/doc-suite"
+    },
+    {
+      "file": "a2z-revit-create-sheets-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-create-sheets-in-revit.png",
+      "tool": "Doc Suite",
+      "title": "A2Z Doc Suite: Create Sheets",
+      "description": "Batch creating sheets by importing from Excel or using a naming rule, with a title block and columns to choose.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/doc-suite"
+    },
+    {
+      "file": "a2z-revit-anno-suite-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-anno-suite-in-revit.png",
+      "tool": "Anno Suite",
+      "title": "A2Z Annotation Suite: task list",
+      "description": "The Anno Suite task window with Auto Dimension. Auto Tag is shown as still in development.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/tools"
+    },
+    {
+      "file": "a2z-revit-auto-dimension-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-auto-dimension-in-revit.png",
+      "tool": "Anno Suite",
+      "title": "A2Z Auto Dimension: previewing dimensions on a floor plan",
+      "description": "Options for what to dimension and how to measure walls, doors and windows, beside a preview of the dimension strings on a floor plan.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/tools"
+    },
+    {
+      "file": "a2z-revit-renumber-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-renumber-in-revit.png",
+      "tool": "ReNumber",
+      "title": "A2Z ReNumber: numbering doors with a rule",
+      "description": "A numbering rule for the door Mark parameter, with three methods: select elements, crossing path, or line points path.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/renumber"
+    },
+    {
+      "file": "a2z-revit-paramport-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-paramport-in-revit.png",
+      "tool": "Paramport",
+      "title": "A2Z Paramport: parameter links for Excel export and import",
+      "description": "Saved parameter links in the project, with buttons to create, export to Excel and import changes back.",
+      "width": 3836,
+      "height": 2054,
+      "page": "https://www.froma2z.co.uk/paramport"
+    },
+    {
+      "file": "a2z-revit-family-library-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-family-library-in-revit.png",
+      "tool": "Family Library",
+      "title": "A2Z Family Library: home screen",
+      "description": "All families, the open project, libraries set by an admin and folders added by the user.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/family-library"
+    },
+    {
+      "file": "a2z-revit-family-library-browse-doors-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-family-library-browse-doors-in-revit.png",
+      "tool": "Family Library",
+      "title": "A2Z Family Library: browsing doors",
+      "description": "Searching and browsing families by category, showing door family thumbnails.",
+      "width": 3836,
+      "height": 2052,
+      "page": "https://www.froma2z.co.uk/family-library"
+    },
+    {
+      "file": "a2z-revit-package-up-prompt-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-package-up-prompt-in-revit.png",
+      "tool": "Package Up",
+      "title": "A2Z Package Up: close open projects first",
+      "description": "The prompt explaining that Package Up detaches a model and copies it with its related files to a new folder, and needs all projects closed first.",
+      "width": 1920,
+      "height": 1033,
+      "page": "https://www.froma2z.co.uk/package-up"
+    },
+    {
+      "file": "a2z-revit-automate-dashboard-in-revit.png",
+      "url": "https://raw.githubusercontent.com/A2Z-Info/A2Z-RVT-extension-update/main/screenshots/a2z-revit-automate-dashboard-in-revit.png",
+      "tool": "Automate",
+      "title": "A2Z Automate: scheduled export jobs",
+      "description": "The A2Z Dashboard, where Expert Sheets PDF and DWG exports and revision history exports are scheduled to run.",
+      "width": 3829,
+      "height": 2049,
+      "page": "https://www.froma2z.co.uk/tools"
+    }
+  ]
+}
